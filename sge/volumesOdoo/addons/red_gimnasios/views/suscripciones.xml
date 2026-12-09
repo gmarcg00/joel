@@ -1,0 +1,24 @@
+<odoo>
+  <data>
+
+    <record model="ir.ui.view" id="red_gimnasios.suscripciones">
+      <field name="name">Suscripciones</field>
+      <field name="model">red_gimnasios.subscription</field>
+      <field name="arch" type="xml">
+        <tree decoration-danger="status=='rechazada'" decoration-warning="status=='borrador'" decoration-success="status=='aprobada'">
+          <field name="name"/>
+          <field name="request_date"/>
+          <field name="email" attrs="{'readonly' : [('status','!=','borrador')]}"/>
+          <field name="status"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="red_gimnasios.action_window_suscripciones">
+      <field name="name">Suscripciones</field>
+      <field name="res_model">red_gimnasios.subscription</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+  </data>
+</odoo>

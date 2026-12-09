@@ -1,0 +1,40 @@
+<odoo>
+  <data>
+    <record model="ir.ui.view" id="desarrollo_software.desarrollador_list_tree">
+      <field name="name">Desarrollo Tree</field>
+      <field name="model">desarrollo_software.desarrollador</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="rol"/>
+          <field name="tasa_horaria_coste"/>
+          <field name="rol"/>
+          <field name="registros_tiempo_id"/>
+          <field name="tareas_ids"/>
+        </tree>
+      </field>
+    </record>
+    
+    <record model="ir.ui.view" id="desarrollo_software.desarrollador_list_form">
+      <field name="name">Desarrollo Form</field>
+      <field name="model">desarrollo_software.desarrollador</field>
+      <field name="arch" type="xml">
+        <form string="Desarrollador">
+          <field name="name"/>
+          <field name="rol"/>
+          <field name="tasa_horaria_coste"/>
+          <field name="rol"/>
+          <field name="registros_tiempo_id"/>
+          <field name="tareas_ids"/>
+        </form>
+      </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="desarrollo_software.action_window_desarrollo">
+      <field name="name">Desarrollo window</field>
+      <field name="res_model">desarrollo_software.desarrollador</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+  
+  </data>
+</odoo>

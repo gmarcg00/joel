@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/opcBorrar"
+        android:title="Borrar"/>
+    <item android:id="@+id/opcEscribir"
+        android:title="Escribir"/>
+    <item android:id="@+id/opcEnviar"
+        android:title="Enviar"/>
+    <item android:id="@+id/opcDibujar"
+        android:title="Dibujar"/>
+</menu>

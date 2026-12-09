@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_red_gimnasios_gym,access_red_gimnasios_gym,model_red_gimnasios_gym,base.group_user,1,1,1,1
+access_red_gimnasios_member,access_red_gimnasios_member,model_red_gimnasios_member,base.group_user,1,1,1,1
+access_red_gimnasios_trainer,access_red_gimnasios_trainer,model_red_gimnasios_trainer,base.group_user,1,1,1,1
+access_red_gimnasios_subscription,access_red_gimnasios_subscription,model_red_gimnasios_subscription,base.group_user,1,1,1,1

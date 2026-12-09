@@ -1,0 +1,24 @@
+<odoo>
+  <data>
+
+    <record model="ir.ui.view" id="red_gimnasios.gimnasios">
+      <field name="name">Gimnasios</field>
+      <field name="model">red_gimnasios.gym</field>
+      <field name="arch" type="xml">
+        <tree editable='top'>
+          <field name="name"/>
+          <field name="code"/>
+          <field name="capacity"/>
+          <field name="member_ids"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.actions.act_window" id="red_gimnasios.action_window_gimnasios">
+      <field name="name">Gimnasios</field>
+      <field name="res_model">red_gimnasios.gym</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+  </data>
+</odoo>

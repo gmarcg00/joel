@@ -1,0 +1,92 @@
+<odoo>
+  <data>
+    <!-- explicit list view definition -->
+
+    <record model="ir.ui.view" id="biblioteca.socio">
+      <field name="name">socio list</field>
+      <field name="model">biblioteca.socio</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="email"/>
+          <field name="telefono"/>
+          <field name="prestamo_id"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="biblioteca.libro">
+      <field name="name">libro list</field>
+      <field name="model">biblioteca.libro</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="autor"/>
+          <field name="isbn"/>
+          <field name="disponible"/>
+          <field name="prestamo_id"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="biblioteca.prestamo">
+      <field name="name">prestamo list</field>
+      <field name="model">biblioteca.prestamo</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="fecha_prestamo"/>
+          <field name="fecha_devolucion"/>
+          <field name="estado"/>
+          <field name="socio_id"/>
+          <field name="libro_id"/>
+        </tree>
+      </field>
+    </record>
+
+
+    <!-- actions opening views on models -->
+     <!-- Socio -->
+    <record model="ir.actions.act_window" id="biblioteca.action_window_socio">
+      <field name="name">socio window</field>
+      <field name="res_model">biblioteca.socio</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+     <!-- Libro -->
+    <record model="ir.actions.act_window" id="biblioteca.action_window_libro">
+      <field name="name">libro window</field>
+      <field name="res_model">biblioteca.libro</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+    <!-- Prestamo -->
+    <record model="ir.actions.act_window" id="biblioteca.action_window_prestamo">
+      <field name="name">prestamo window</field>
+      <field name="res_model">biblioteca.prestamo</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+
+
+    <!-- Top menu item -->
+
+    <menuitem name="Biblioteca" id="biblioteca.menu_root_libreria"/>
+
+    <!-- menu categories -->
+
+    <menuitem name="Socio" id="biblioteca.menu_socio" parent="biblioteca.menu_root_libreria"/>
+    <menuitem name="Libro" id="biblioteca.menu_libro" parent="biblioteca.menu_root_libreria"/>
+    <menuitem name="Prestamo" id="biblioteca.menu_prestamo" parent="biblioteca.menu_root_libreria"/>
+
+    <!-- actions -->
+
+    <menuitem name="List socio" id="biblioteca.menu_socio_list" parent="biblioteca.menu_socio"
+              action="biblioteca.action_window_socio"/>
+
+    <menuitem name="List libro" id="biblioteca.menu_libro_list" parent="biblioteca.menu_libro"
+              action="biblioteca.action_window_libro"/>
+
+    <menuitem name="List prestamo" id="biblioteca.menu_prestamo_list" parent="biblioteca.menu_prestamo"
+              action="biblioteca.action_window_prestamo"/>
+
+  </data>
+</odoo>

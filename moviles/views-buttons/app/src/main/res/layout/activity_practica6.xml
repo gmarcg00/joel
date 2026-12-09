@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:padding="100dp">
+
+    <!-- Vista cuadrada que vamos a manipular -->
+    <View
+        android:id="@+id/cuadro"
+        android:layout_width="161dp"
+        android:layout_height="138dp"
+        android:layout_marginBottom="24dp"
+        android:background="@android:color/holo_blue_light" />
+
+    <!-- Botones de control -->
+    <Button
+        android:id="@+id/btnVisibilidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="showAndHide"
+        android:text="Ocultar/Mostrar" />
+
+    <Button
+        android:id="@+id/btnMover"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="move"
+        android:text="Mover" />
+
+    <Button
+        android:id="@+id/btnRotar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="rotate"
+        android:text="Rotar" />
+
+    <Button
+        android:id="@+id/btnEscalar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="scale"
+        android:text="Escalar" />
+
+    <Button
+        android:id="@+id/btnOpacidad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="changeOpacity"
+        android:text="Opacidad" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="resetAll"
+        android:text="Reset" />
+
+</LinearLayout>

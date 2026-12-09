@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_taller_cliente_user,taller.cliente.user,model_taller_cliente,base.group_user,1,1,1,1
+access_taller_vehiculo_user,taller.vehiculo.user,model_taller_vehiculo,base.group_user,1,1,1,1
+access_taller_pieza_user,taller.pieza.user,model_taller_pieza,base.group_user,1,1,1,1
+access_taller_reparacion_user,taller.reparacion.user,model_taller_reparacion,base.group_user,1,1,1,1

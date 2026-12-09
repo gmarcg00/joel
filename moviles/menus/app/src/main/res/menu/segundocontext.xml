@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/opcBorrar"
+        android:title="Salir"/>
+    <item android:id="@+id/opcEscribir"
+        android:title="Entrar"/>
+    <item android:id="@+id/opcEnviar"
+        android:title="Volver"/>
+</menu>

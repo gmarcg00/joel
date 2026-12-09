@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_desarrollo_software_desarrollador,desarrollo_software_desarrollador,model_desarrollo_software_desarrollador,base.group_user,1,1,1,1
+access_desarrollo_software_proyecto,desarrollo_software_proyecto,model_desarrollo_software_proyecto,base.group_user,1,1,1,1
+access_desarrollo_software_tarea,desarrollo_software_tarea,model_desarrollo_software_tarea,base.group_user,1,1,1,1
+access_desarrollo_software_registro_tiempo,desarrollo_software_registro_tiempo,model_desarrollo_software_registro_tiempo,base.group_user,1,1,1,1

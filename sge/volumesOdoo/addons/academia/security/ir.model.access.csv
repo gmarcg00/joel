@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_academia_alumno,access_academia_alumno,model_academia_alumno,base.group_user,1,1,1,1
+access_academia_curso,access_academia_curso,model_academia_curso,base.group_user,1,1,1,1
+access_academia_matricula,access_academia_matricula,model_academia_matricula,base.group_user,1,1,1,1

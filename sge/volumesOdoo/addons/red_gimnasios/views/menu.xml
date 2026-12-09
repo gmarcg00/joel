@@ -1,0 +1,18 @@
+<odoo>
+    <data>
+
+        <!-- Top menu item -->
+
+    <menuitem name="Gestion de Gimnasios - JGS" id="red_gimnasios.menu_root"/>
+
+    <!-- menu categories -->
+
+    <menuitem name="Lista Gimnasios" id="red_gimnasios.menu_1_list" parent="red_gimnasios.menu_root"
+              action="red_gimnasios.action_window_gimnasios"/>
+    <menuitem name="Lista Miembros" id="red_gimnasios.menu_2_list" parent="red_gimnasios.menu_root"
+              action="red_gimnasios.action_window_miembros"/>
+    <menuitem name="Lista Suscripciones" id="red_gimnasios.menu_3_list" parent="red_gimnasios.menu_root"
+              action="red_gimnasios.action_window_suscripciones"/>
+
+    </data>
+</odoo>

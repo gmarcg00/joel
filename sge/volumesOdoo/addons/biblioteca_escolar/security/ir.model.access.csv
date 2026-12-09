@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_biblioteca_escolar_autor,access_biblioteca_escolar_autor,model_biblioteca_escolar_autor,base.group_user,1,1,1,1
+access_biblioteca_escolar_libro,access_biblioteca_escolar_libro,model_biblioteca_escolar_libro,base.group_user,1,1,1,1
+access_biblioteca_escolar_ejemplar,access_biblioteca_escolar_ejemplar,model_biblioteca_escolar_ejemplar,base.group_user,1,1,1,1
+access_biblioteca_escolar_ejemplar,access_biblioteca_escolar_ejemplar,model_biblioteca_escolar_ejemplar,base.group_user,1,1,1,1
+access_biblioteca_escolar_prestamo,access_biblioteca_escolar_prestamo,model_biblioteca_escolar_prestamo,base.group_user,1,1,1,1

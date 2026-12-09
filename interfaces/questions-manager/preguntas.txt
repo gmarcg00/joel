@@ -1,0 +1,10 @@
+1- ¿Cuál es la capital de España?; a) Madrid; b) Barcelona; c) Valencia
+2- ¿Cuánto es 2 + 2?; a) 3; b) 4; c) 5
+3- ¿Qué lenguaje se usa principalmente con Spring?; a) Python; b) Java; c) JavaScript
+4- ¿Cuál es el planeta más cercano al Sol?; a) Venus; b) Mercurio; c) Marte
+5- ¿Quién escribió Don Quijote?; a) Cervantes; b) Lorca; c) Quevedo
+6- ¿Qué estructura de datos no permite duplicados?; a) List; b) Set; c) Array
+7- ¿Qué significa HTML?; a) Hyper Trainer Marking Language; b) HyperText Markup Language; c) HighText Machine Language
+8- ¿Cuál es el resultado de 10 / 2?; a) 2; b) 5; c) 10
+9- ¿Qué base de datos es NoSQL?; a) MySQL; b) PostgreSQL; c) MongoDB
+10- ¿Qué palabra clave se usa para herencia en Java?; a) implements; b) extends; c) inherits

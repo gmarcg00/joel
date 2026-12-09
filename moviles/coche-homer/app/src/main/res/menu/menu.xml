@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:id="@+id/menuOp1"
+        android:title="Joel Garcia" />
+    <item android:id="@+id/menuOp2"
+        android:title="Opciones" >
+        <menu>
+            <item android:id="@+id/subMenu3Op1"
+                android:title="Nuevo Vehiculo" />
+            <item android:id="@+id/subMenu3Op2"
+                android:title="Guardar Vehiculo" />
+        </menu>
+    </item>
+
+</menu>

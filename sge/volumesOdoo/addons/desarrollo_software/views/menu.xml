@@ -1,0 +1,12 @@
+<odoo>
+    <data>
+    <!-- Top menu item -->
+
+    <menuitem name="PAPA" id="desarrollo_software.menu_root"/>
+
+    <!-- menu categories -->
+
+    <menuitem name="Hijo 1" id="desarrollo_software.menu_1" parent="desarrollo_software.menu_root"/>
+    <menuitem name="Hijo 2" id="desarrollo_software.menu_2" parent="desarrollo_software.menu_root"/>
+  </data>
+</odoo>

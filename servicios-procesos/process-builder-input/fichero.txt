@@ -1,0 +1,15 @@
+ El volumen de la unidad C es Windows
+ El n£mero de serie del volumen es: 2426-2B3E
+
+ Directorio de C:\repos\otros\joel\Servicios y Procesos\ProcessbuilderInput
+
+02/10/2026  17:32    <DIR>          .
+02/10/2026  16:58    <DIR>          ..
+02/10/2026  16:58               352 .gitignore
+02/10/2026  17:27    <DIR>          .idea
+02/10/2026  17:32                 0 fichero.txt
+02/10/2026  17:10    <DIR>          out
+02/10/2026  16:58               433 ProcessbuilderInput.iml
+02/10/2026  17:32    <DIR>          src
+               3 archivos            785 bytes
+               5 dirs  53.658.591.232 bytes libres

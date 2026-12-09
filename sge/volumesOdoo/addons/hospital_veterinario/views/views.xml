@@ -1,0 +1,103 @@
+<odoo>
+  <data>
+
+    <record model="ir.ui.view" id="hospital_veterinario_mascota_list">
+      <field name="name">Mascota</field>
+      <field name="model">hospital_veterinario.mascota</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="especie"/>
+          <field name="fecha_nacimiento"/>
+          <field name="edad_anios"/>
+          <field name="tratamientos"/>
+          <field name="mascota_id"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="hospital_veterinario_propietario_list">
+      <field name="name">Propietario</field>
+      <field name="model">hospital_veterinario.propietario</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="name"/>
+          <field name="dni"/>
+          <field name="email"/>
+          <field name="telefono"/>
+          <field name="mascotas"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="hospital_veterinario_servicioMedico_list">
+      <field name="name">Servicio Medico</field>
+      <field name="model">hospital_veterinario.servicio_medico</field>
+      <field name="arch" type="xml">
+        <tree>
+          <field name="nombre_servicio"/>
+          <field name="precio_base"/>
+          <field name="es_urgencia"/>
+        </tree>
+      </field>
+    </record>
+
+    <record model="ir.ui.view" id="hospital_veterinario_tratamiento_list">
+      <field name="name">Tratamiento</field>
+      <field name="model">hospital_veterinario.tratamiento</field>
+      <field name="arch" type="xml">
+        <tree decoration-danger="estado_facturacion=='pendiente'" decoration-warning="estado_facturacion=='facturado'" decoration-success="estado_facturacion=='pagado'"  default_order="fecha_consulta desc">
+          <field name="fecha_consulta"/>
+          <field name="diagnostico"/>
+          <field name="estado_facturacion" attrs="{'readonly': [('monto_total_calculado', '=', 0)]}" force_save="1"/>
+          <field name="es_urgencia"/>
+          <field name="monto_total_calculado"/>
+          <field name="tratamiento_id"/>
+        </tree>
+      </field>
+    </record>
+
+
+    <!-- actions opening views on models -->
+<!--
+    <record model="ir.actions.act_window" id="hospital_veterinario.action_window">
+      <field name="name">hospitalVeterinario window</field>
+      <field name="res_model">hospital_veterinario.hospital_veterinario</field>
+      <field name="view_mode">tree,form</field>
+    </record>
+-->
+
+    <!-- server action to the one above -->
+<!--
+    <record model="ir.actions.server" id="hospital_veterinario.action_server">
+      <field name="name">hospitalVeterinario server</field>
+      <field name="model_id" ref="model_hospital_veterinario_hospital_veterinario"/>
+      <field name="state">code</field>
+      <field name="code">
+        action = {
+          "type": "ir.actions.act_window",
+          "view_mode": "tree,form",
+          "res_model": model._name,
+        }
+      </field>
+    </record>
+-->
+
+    <!-- Top menu item -->
+<!--
+    <menuitem name="hospitalVeterinario" id="hospital_veterinario.menu_root"/>
+-->
+    <!-- menu categories -->
+<!--
+    <menuitem name="Menu 1" id="hospital_veterinario.menu_1" parent="hospital_veterinario.menu_root"/>
+    <menuitem name="Menu 2" id="hospital_veterinario.menu_2" parent="hospital_veterinario.menu_root"/>
+-->
+    <!-- actions -->
+<!--
+    <menuitem name="List" id="hospital_veterinario.menu_1_list" parent="hospital_veterinario.menu_1"
+              action="hospital_veterinario.action_window"/>
+    <menuitem name="Server to list" id="hospital_veterinario" parent="hospital_veterinario.menu_2"
+              action="hospital_veterinario.action_server"/>
+-->
+  </data>
+</odoo>
